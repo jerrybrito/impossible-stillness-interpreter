@@ -1,0 +1,2 @@
+# Requires: meta-waiting
+# (Not available on PyPI)
